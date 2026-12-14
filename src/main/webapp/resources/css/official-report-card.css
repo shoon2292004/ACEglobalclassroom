@@ -1,0 +1,24 @@
+.report-toolbar-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.report-toolbar-actions button{font:inherit}
+.or-modal-open{overflow:hidden}
+.or-modal-backdrop[hidden]{display:none!important}
+.or-modal-backdrop{position:fixed;inset:0;z-index:10050;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(15,23,42,.52)}
+.or-modal{width:min(540px,100%);max-height:min(90vh,820px);overflow:auto;padding:22px;border:1px solid #dbe3ef;border-radius:16px;background:#fff;box-shadow:0 24px 70px rgba(15,23,42,.28);color:#0f172a}
+.or-modal header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.or-modal h2{margin:0;color:#0f172a;font:700 21px/1.25 Arial,Helvetica,sans-serif}
+.or-modal-close{width:36px;height:36px;border:0;border-radius:50%;background:#f1f5f9;color:#334155;font-size:25px;line-height:1;cursor:pointer}
+.or-modal>label{display:grid;gap:7px;margin:14px 0;color:#334155;font:600 14px Arial,Helvetica,sans-serif}
+.or-modal input[type=text],.or-modal input[type=file]{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#0f172a;font:400 15px Arial,Helvetica,sans-serif}
+.or-modal input:focus{outline:3px solid rgba(37,99,235,.18);border-color:#2563eb}
+.or-modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}
+.or-modal-actions button,.or-signature-tabs button,.or-upload-signature{min-height:38px;padding:9px 13px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#1e3a8a;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer}
+.or-modal-actions .or-primary{border-color:#2563eb;background:#2563eb;color:#fff}
+.or-modal-actions .or-secondary{background:#fff;color:#334155}
+.or-status{min-height:18px;margin:10px 0 0;color:#166534;font:13px Arial,Helvetica,sans-serif}
+.or-signature-tabs{display:flex;align-items:center;gap:9px;margin:12px 0}
+.or-signature-tabs .active{border-color:#2563eb;background:#eff6ff;color:#1d4ed8}
+.or-upload-signature{position:relative;display:inline-flex;align-items:center}
+.or-upload-signature input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.or-signature-canvas{display:block;width:100%;height:150px;border:1px dashed #94a3b8;border-radius:10px;background:#fbfdff;touch-action:none}
+@media(max-width:620px){.report-toolbar{align-items:flex-start;gap:10px;flex-direction:column}.report-toolbar-actions{justify-content:flex-start}.or-modal{padding:18px}}
+@media print{.or-modal-backdrop{display:none!important}}

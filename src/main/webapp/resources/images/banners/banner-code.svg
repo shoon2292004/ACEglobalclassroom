@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg-code" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#3730A3"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg-code)"/>
+  <!-- Subtle grid dots -->
+  <g fill="#FFFFFF" fill-opacity="0.12">
+    <circle cx="720" cy="40" r="3"/><circle cx="760" cy="40" r="3"/><circle cx="800" cy="40" r="3"/>
+    <circle cx="720" cy="80" r="3"/><circle cx="760" cy="80" r="3"/><circle cx="800" cy="80" r="3"/>
+    <circle cx="720" cy="120" r="3"/><circle cx="760" cy="120" r="3"/><circle cx="800" cy="120" r="3"/>
+  </g>
+  <circle cx="1090" cy="260" r="160" fill="#818CF8" fill-opacity="0.16"/>
+  <circle cx="920" cy="30" r="120" fill="#22D3EE" fill-opacity="0.12"/>
+
+  <!-- Code Editor Window -->
+  <g transform="translate(770, 44)">
+    <rect x="0" y="0" width="370" height="232" rx="16" fill="#0F172A" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+    <rect x="0" y="0" width="370" height="34" rx="16" fill="#FFFFFF" fill-opacity="0.08"/>
+    <circle cx="24" cy="17" r="5" fill="#F87171"/>
+    <circle cx="42" cy="17" r="5" fill="#FBBF24"/>
+    <circle cx="60" cy="17" r="5" fill="#34D399"/>
+
+    <!-- Code lines -->
+    <rect x="26" y="56" width="84" height="10" rx="5" fill="#38BDF8" fill-opacity="0.85"/>
+    <rect x="122" y="56" width="128" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+
+    <rect x="46" y="84" width="60" height="10" rx="5" fill="#A78BFA" fill-opacity="0.85"/>
+    <rect x="118" y="84" width="164" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.28"/>
+
+    <rect x="66" y="112" width="110" height="10" rx="5" fill="#34D399" fill-opacity="0.85"/>
+    <rect x="188" y="112" width="90" height="10" rx="5" fill="#FBBF24" fill-opacity="0.8"/>
+
+    <rect x="66" y="140" width="190" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.26"/>
+    <rect x="46" y="168" width="94" height="10" rx="5" fill="#38BDF8" fill-opacity="0.75"/>
+    <rect x="26" y="196" width="52" height="10" rx="5" fill="#A78BFA" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Floating Brackets -->
+  <text x="690" y="210" font-family="monospace" font-size="78" font-weight="700" fill="#FFFFFF" fill-opacity="0.16">&lt;/&gt;</text>
+</svg>

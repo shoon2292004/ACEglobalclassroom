@@ -1,0 +1,686 @@
+/* ==========================================================================
+   ACE Global Classroom — Grades, Report Cards, Certificate & Leaderboard
+   ========================================================================== */
+
+.gr-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0 18px;
+}
+
+.gr-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.gr-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.gr-kpi-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.gr-kpi-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.gr-kpi-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* ==================== GRADEBOOK MATRIX ==================== */
+.gr-matrix-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.gr-matrix-scroll {
+  overflow-x: auto;
+}
+
+.gr-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.gr-matrix-table th,
+.gr-matrix-table td {
+  border-bottom: 1px solid #e2e8f0;
+  border-right: 1px solid #f1f5f9;
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.gr-matrix-table th:last-child,
+.gr-matrix-table td:last-child {
+  border-right: none;
+}
+
+.gr-matrix-table thead th {
+  background: #f8fafc;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #334155;
+  vertical-align: top;
+}
+
+.gr-sticky-col {
+  position: sticky;
+  left: 0;
+  background: #ffffff;
+  z-index: 2;
+  min-width: 220px;
+  box-shadow: 2px 0 6px rgba(15, 23, 42, 0.04);
+}
+
+thead .gr-sticky-col {
+  background: #f8fafc;
+  z-index: 3;
+}
+
+.gr-col-due {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 3px;
+}
+
+.gr-col-title {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  text-decoration: none;
+  margin-bottom: 3px;
+}
+
+.gr-col-title:hover {
+  text-decoration: underline;
+}
+
+.gr-col-meta {
+  font-size: 0.74rem;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gr-lock-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+/* Class average row (Stitch inspiration) */
+.gr-avg-row td {
+  background: #eff6ff;
+  font-weight: 700;
+  color: #1e3a8a;
+  font-size: 0.85rem;
+}
+
+.gr-avg-row .gr-sticky-col {
+  background: #eff6ff;
+}
+
+.gr-student-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gr-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.gr-student-name {
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 0.88rem;
+}
+
+.gr-cell-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 0.86rem;
+  padding: 4px 6px;
+  border-radius: 8px;
+  transition: background 0.15s ease;
+}
+
+.gr-cell-link:hover {
+  background: #f1f5f9;
+}
+
+.gr-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.gr-pill-green {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.gr-pill-red {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.gr-pill-purple {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.gr-pill-blue {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.gr-pill-slate {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.gr-history-btn {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  padding: 3px 5px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.gr-history-btn:hover {
+  background: #e2e8f0;
+  color: #1d4ed8;
+}
+
+.gr-overall-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  font-size: 0.88rem;
+  color: #0f172a;
+}
+
+.gr-letter-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+/* ==================== LEADERBOARD PODIUM & STANDINGS ==================== */
+.lb-podium-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: end;
+  margin-bottom: 20px;
+}
+
+.lb-podium-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 22px 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.lb-podium-card.is-first {
+  background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+  border: 1.5px solid #93c5fd;
+  padding: 28px 18px;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.1);
+}
+
+.lb-podium-avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.lb-podium-card.is-first .lb-podium-avatar {
+  width: 68px;
+  height: 68px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1.3rem;
+}
+
+.lb-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.lb-rank-gold {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.lb-rank-silver {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.lb-rank-bronze {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.lb-podium-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 3px;
+}
+
+.lb-podium-pts {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.lb-progress-banner {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.lb-progress-track {
+  width: 220px;
+  height: 8px;
+  background: #dbeafe;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.lb-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 999px;
+}
+
+.lb-row-me td {
+  background: #eff6ff;
+}
+
+/* ==================== REPORT CARDS & CERTIFICATE ==================== */
+.rc-period-bar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.rc-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.rc-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Keep report-card actions readable in a fixed two-column grid. */
+.rc-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin-top: 8px;
+}
+.rc-action-grid > a,
+.rc-action-grid > button,
+.rc-action-grid > .rc-no-certificate {
+  box-sizing: border-box;
+  display: flex;
+  min-width: 0;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px !important;
+  padding: 8px 10px !important;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+}
+.rc-action-grid > a,
+.rc-action-grid > button { width: 100%; }
+.rc-action-grid > .rc-no-certificate {
+  color: #64748b;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+  font-size: 0.68rem;
+}
+
+.rc-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rc-score-summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+/* Printable Certificate */
+.cert-shell {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 28px 18px 48px;
+}
+
+.cert-toolbar {
+  max-width: 860px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cert-paper {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 40px 44px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  position: relative;
+}
+
+.cert-top-accent {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #b91c1c 0%, #2563eb 100%);
+  margin-bottom: 26px;
+}
+
+.cert-brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cert-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.cert-ace-mark {
+  background: #b91c1c;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+}
+
+.cert-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px;
+}
+
+.cert-subtitle {
+  color: #475569;
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+.cert-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.cert-summary-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.cert-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.cert-items-table th,
+.cert-items-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 0.88rem;
+}
+
+.cert-items-table th {
+  background: #f8fafc;
+  font-weight: 700;
+  color: #334155;
+}
+
+.cert-comment-box {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 28px;
+}
+
+.cert-sign-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 1px dashed #cbd5e1;
+}
+
+@media (max-width: 760px) {
+  .lb-podium-grid {
+    grid-template-columns: 1fr;
+  }
+  .cert-paper {
+    padding: 24px 18px;
+  }
+  .cert-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .cert-shell {
+    background: #ffffff;
+    padding: 0;
+  }
+  .cert-toolbar {
+    display: none !important;
+  }
+  .cert-paper {
+    border: 1.5px solid #94a3b8;
+    box-shadow: none;
+    max-width: 100%;
+    padding: 24px;
+  }
+}
+.cw-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+}
+
+
+/* Teacher gradebook: preserve readable columns and scroll horizontally as assignments grow. */
+.gr-teacher-matrix-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gr-teacher-matrix-table {
+  width: max-content;
+  min-width: 100%;
+  table-layout: auto;
+}
+
+.gr-teacher-matrix-table thead th.gr-assignment-col,
+.gr-teacher-matrix-table tbody td:not(.gr-sticky-col):nth-child(n + 2):nth-last-child(n + 3) {
+  min-width: 120px;
+}
+
+.gr-teacher-matrix-table .gr-sticky-col {
+  min-width: 210px;
+  background: #fff;
+}
+
+.gr-teacher-matrix-table thead .gr-sticky-col {
+  background: #f8fafc;
+}
+
+.gr-teacher-matrix-table tbody td:not(.gr-sticky-col) {
+  white-space: nowrap;
+}
+
+.gr-teacher-matrix-table .gr-summary-col,
+.gr-teacher-matrix-table .gr-scale-col {
+  min-width: 115px;
+  white-space: nowrap;
+}
+
+.gr-teacher-matrix-table .gr-summary-col .gr-col-due,
+.gr-teacher-matrix-table .gr-scale-col .gr-col-due {
+  white-space: nowrap;
+}
+
+.gr-teacher-matrix-table .gr-assignment-col .gr-col-due {
+  white-space: nowrap;
+}
+
+.gr-teacher-matrix-table .gr-col-title {
+  max-width: 190px;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}

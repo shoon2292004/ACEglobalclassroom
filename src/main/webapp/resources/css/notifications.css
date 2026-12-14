@@ -1,0 +1,359 @@
+.notif-center-container {
+  max-width: 960px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 28px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.notif-center-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.notif-center-title {
+  margin: 0 0 4px;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.notif-center-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.notif-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.notif-action-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.notif-action-btn:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.notif-action-btn.is-primary {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.notif-action-btn.is-primary:hover {
+  background: #1d4ed8;
+}
+
+.notif-action-btn.is-danger {
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.notif-action-btn.is-danger:hover {
+  background: #fef2f2;
+}
+
+.notif-filter-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.notif-filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #475569;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notif-filter-tab.active {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+
+.notif-tab-pill {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.notif-center-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notif-row-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid transparent;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.notif-row-card:hover {
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.notif-row-card.is-unread {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  border-left: 4px solid #2563eb;
+}
+
+.notif-row-card.is-unread:hover {
+  background: #dbeafe;
+}
+
+.notif-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.notif-row-title-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notif-row-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #2563eb;
+  flex-shrink: 0;
+}
+
+.notif-row-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.notif-row-msg {
+  margin: 0;
+  font-size: 0.87rem;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.notif-row-msg strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.notif-row-time {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 2px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  font-size: 0.75rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.notif-row-card.is-unread .notif-row-time {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.notif-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.notif-row-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notif-row-btn:hover {
+  background: #f1f5f9;
+}
+
+.notif-row-btn.is-delete {
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.notif-row-btn.is-delete:hover {
+  background: #fef2f2;
+}
+
+.notif-empty-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 44px 24px;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.94rem;
+}
+
+@media (max-width: 680px) {
+  .notif-row-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.notif-detail-modal-box {
+  max-width: 480px;
+}
+
+.notif-detail-body {
+  padding: 18px 24px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notif-detail-message {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #1e293b;
+}
+
+.notif-tab-pill.is-danger-pill {
+  background: #dc2626;
+}
+
+.notif-filter-tab.is-report-tab.active {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.report-abuse-owner-section {
+  background: #fff7f7;
+  border: 1px solid #fecaca;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.report-abuse-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.report-abuse-section-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.report-abuse-badge {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.report-abuse-section-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #7f1d1d;
+}
+
+.report-abuse-section-hint {
+  font-size: 0.8rem;
+  color: #991b1b;
+}
+
+.notif-row-card.is-report-abuse {
+  border-color: #fecaca;
+}
+
+.notif-row-card.is-report-abuse.is-unread {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  border-left: 4px solid #dc2626;
+}
+
+.notif-row-dot.is-danger-dot {
+  background: #dc2626;
+}
+
+.notif-row-btn.is-review-link {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+  text-decoration: none;
+}
+
+.notif-row-btn.is-review-link:hover {
+  background: #fee2e2;
+}
+
+.notif-row-btn.is-people-link {
+  text-decoration: none;
+}

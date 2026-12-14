@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg-books" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="accent-books" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg-books)"/>
+  <circle cx="1060" cy="70" r="190" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="940" cy="280" r="150" fill="#FFFFFF" fill-opacity="0.07"/>
+  <circle cx="1150" cy="260" r="110" fill="#38BDF8" fill-opacity="0.14"/>
+
+  <!-- Stacked & Open Books Illustration on Right -->
+  <g transform="translate(760, 48)">
+    <!-- Bottom horizontal book -->
+    <rect x="30" y="185" width="320" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.18"/>
+    <rect x="44" y="195" width="280" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.16"/>
+    <rect x="260" y="185" width="24" height="44" fill="#F59E0B" fill-opacity="0.75"/>
+
+    <!-- Middle tilted book -->
+    <g transform="rotate(-6 200 160)">
+      <rect x="55" y="130" width="280" height="42" rx="8" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="70" y="142" width="160" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+      <rect x="285" y="130" width="20" height="42" fill="#34D399" fill-opacity="0.8"/>
+    </g>
+
+    <!-- Open Book -->
+    <g transform="translate(95, 18)">
+      <path d="M120 34 C90 16, 40 16, 12 28 L12 118 C40 106, 90 106, 120 124 Z" fill="url(#accent-books)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5"/>
+      <path d="M120 34 C150 16, 200 16, 228 28 L228 118 C200 106, 150 106, 120 124 Z" fill="url(#accent-books)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5"/>
+      <line x1="120" y1="34" x2="120" y2="124" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2.5"/>
+      <line x1="34" y1="52" x2="96" y2="52" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+      <line x1="34" y1="70" x2="96" y2="70" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+      <line x1="34" y1="88" x2="82" y2="88" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+      <line x1="144" y1="52" x2="206" y2="52" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+      <line x1="144" y1="70" x2="206" y2="70" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+      <line x1="144" y1="88" x2="192" y2="88" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+      <!-- Bookmark ribbon -->
+      <path d="M180 20 L196 20 L196 62 L188 54 L180 62 Z" fill="#FBBF24" fill-opacity="0.9"/>
+    </g>
+  </g>
+</svg>

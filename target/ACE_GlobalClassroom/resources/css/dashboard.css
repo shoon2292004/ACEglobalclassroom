@@ -1,0 +1,382 @@
+@charset "UTF-8";
+
+.dashboard-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Top Bar with Title & Filter Tabs */
+.dashboard-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.page-title {
+  font-family: var(--font-headline);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 34px;
+  color: var(--text-main);
+}
+
+.course-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Google Classroom Style Role Filter Tabs */
+.filter-tabs-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--bg-surface);
+  padding: 4px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+}
+
+.filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+}
+
+.filter-tab:hover {
+  color: var(--primary);
+}
+
+.filter-tab.active {
+  background-color: var(--soft-blue-tint);
+  color: var(--primary);
+  border-color: var(--soft-blue-border);
+  font-weight: 600;
+}
+
+/* 3-Column Responsive Class Grid */
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .class-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .class-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Individual Class Card (overflow: visible so dropdown menu isn't clipped) */
+.class-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.class-card:active {
+  cursor: grabbing;
+}
+
+.class-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--soft-blue-border);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.card-banner {
+  position: relative;
+  color: #FFFFFF;
+  padding: 20px;
+  min-height: 125px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+}
+
+.card-banner.bg-banner-ocean,
+.card-banner.bg-banner-blue    { background: linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 100%); }
+.card-banner.bg-banner-teal    { background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%); }
+.card-banner.bg-banner-indigo  { background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%); }
+.card-banner.bg-banner-amber   { background: linear-gradient(135deg, #b45309 0%, #f59e0b 100%); }
+.card-banner.bg-banner-emerald { background: linear-gradient(135deg, #047857 0%, #10b981 100%); }
+.card-banner.bg-banner-rose    { background: linear-gradient(135deg, #be123c 0%, #f43f5e 100%); }
+.card-banner.bg-banner-plum    { background: linear-gradient(135deg, #6b21a8 0%, #a855f7 100%); }
+.card-banner.bg-banner-slate   { background: linear-gradient(135deg, #1e293b 0%, #475569 100%); }
+
+.card-banner.has-banner-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.card-banner.has-banner-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.34) 0%, rgba(15, 23, 42, 0.68) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.card-banner.has-banner-image .banner-shape-1,
+.card-banner.has-banner-image .banner-shape-2 {
+  display: none;
+}
+
+/* Decorative Shapes on Banner */
+.banner-shape-1 {
+  position: absolute;
+  right: -24px;
+  top: -24px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.banner-shape-2 {
+  position: absolute;
+  right: 28px;
+  bottom: -32px;
+  width: 85px;
+  height: 85px;
+  border-radius: 14px;
+  transform: rotate(15deg);
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.card-banner-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card-title {
+  font-family: var(--font-headline);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+  color: #FFFFFF;
+  display: block;
+}
+
+.card-title:hover {
+  text-decoration: underline;
+}
+
+.card-section {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.role-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.role-pill.teaching {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+}
+
+.role-pill.enrolled {
+  background-color: rgba(15, 23, 42, 0.25);
+  color: #FFFFFF;
+}
+
+.card-meta {
+  position: relative;
+  z-index: 2;
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+/* Card Footer */
+.card-footer {
+  padding: 10px 16px;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 0 0 15px 15px;
+}
+
+.course-code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.card-action-btn:hover {
+  background-color: var(--soft-blue-tint);
+  color: var(--primary);
+}
+
+/* ===== 3-Dots Dropdown Menu ===== */
+.card-menu-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.card-dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: 42px;
+  min-width: 175px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
+  padding: 6px 0;
+  z-index: 80;
+}
+
+.card-dropdown-menu.open {
+  display: block;
+}
+
+.card-dropdown-menu .menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.card-dropdown-menu .menu-item:hover {
+  background-color: #F8FAFC;
+}
+
+.card-dropdown-menu .menu-item.text-danger {
+  color: #DC2626;
+}
+
+.card-dropdown-menu .menu-item.text-danger:hover {
+  background-color: #FEF2F2;
+}
+
+/* ===== Drag & Drop Placeholder ===== */
+.class-card.dragging {
+  opacity: 0.92;
+  transform: scale(1.02);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+  z-index: 100;
+}
+
+.card-drop-placeholder {
+  background-color: #E2E8F0;
+  border: 2px dashed #CBD5E1;
+  border-radius: 16px;
+  min-height: 185px;
+}
+
+/* ===== Hidden Enrolled Classes & Pill Button ===== */
+.class-card.is-hidden-card {
+  display: none !important;
+}
+
+.class-grid.showing-hidden .class-card.is-hidden-card {
+  display: flex !important;
+  opacity: 0.72;
+  border: 1.5px dashed #94A3B8;
+}
+
+.hidden-classes-bar {
+  margin-top: 4px;
+}
+
+.btn-show-hidden {
+  background-color: var(--soft-blue-tint);
+  color: var(--primary);
+  border: 1px solid var(--soft-blue-border);
+  border-radius: 9999px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-show-hidden:hover {
+  background-color: #DBEAFE;
+}
+
+.empty-state-box {
+  display: none;
+  text-align: center;
+  padding: 48px 24px;
+  background-color: var(--bg-surface);
+  border: 1px dashed var(--border-color);
+  border-radius: 16px;
+  color: var(--text-muted);
+}

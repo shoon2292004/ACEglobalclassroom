@@ -1,0 +1,132 @@
+@charset "UTF-8";
+/* 100% Offline-ready local system fonts */
+
+:root {
+    /* Primary Education Blue / Slate Theme (90% Base) */
+    --color-primary: #1D4ED8;
+    --color-primary-hover: #1E40AF;
+    --color-surface: #FFFFFF;
+    --color-surface-low: #F8FAFC;
+    --color-on-surface: #1E293B;
+    --color-on-surface-variant: #475569;
+    --color-outline-variant: #E2E8F0;
+
+    /* Clean Soft Blue Tints */
+    --color-soft-blue-tint: #EFF6FF;
+    --color-soft-blue-surface: #DBEAFE;
+    --color-soft-blue-border: #BFDBFE;
+    --color-on-primary-container: #1E3A8A;
+
+    /* ACE School Brand Accent (10% Logo Highlight Only) */
+    --ace-brand-red: #C8102E;
+    --ace-brand-red-dark: #9F0D24;
+
+    --color-error-bg: #FEE2E2;
+    --color-error-text: #7F1D1D;
+    --font-display: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Layout & Dashboard Aliases (layout.css နှင့် dashboard.css အတွက် ချိတ်ဆက်ပေးခြင်း) */
+    --primary: var(--color-primary);
+    --on-primary: #FFFFFF;
+    --soft-blue-tint: var(--color-soft-blue-tint);
+    --soft-blue-surface: var(--color-soft-blue-surface);
+    --soft-blue-border: var(--color-soft-blue-border);
+    --on-primary-container: var(--color-on-primary-container);
+    --bg-page: var(--color-surface-low);
+    --bg-surface: var(--color-surface);
+    --bg-surface-hover: #F1F5F9;
+    --text-main: var(--color-on-surface);
+    --text-muted: var(--color-on-surface-variant);
+    --border-color: var(--color-outline-variant);
+    --font-headline: var(--font-display);
+
+    /* Classroom Card Banner Colors */
+    --banner-crimson: #C8102E;
+    --banner-blue: #2563EB;
+    --banner-ocean: #1D4ED8;
+    --banner-teal: #0F766E;
+    --banner-indigo: #4338CA;
+    --banner-amber: #B45309;
+    --banner-rose: #BE123C;
+    --banner-emerald: #047857;
+    --banner-plum: #7E22CE;
+    --banner-slate: #334155;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: var(--font-body);
+    background-color: var(--color-surface-low);
+    color: var(--color-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Auth စာမျက်နှာရှိ Link များအတွက်သာ Underline ပြန်ပေးရန် */
+.auth-link,
+.auth-card a {
+    color: var(--color-primary);
+}
+
+.auth-link:hover,
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+input {
+    font-family: inherit;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    user-select: none;
+    line-height: 1;
+    width: 1em;
+    height: 1em;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Shared Banner Colors (Sidebar Avatars & Dashboard Cards နှစ်ခုလုံးတွင် သုံးရန်) */
+.bg-banner-crimson { background-color: var(--banner-crimson); }
+.bg-banner-blue    { background-color: var(--banner-blue); }
+.bg-banner-ocean   { background-color: var(--banner-ocean); }
+.bg-banner-teal    { background-color: var(--banner-teal); }
+.bg-banner-indigo  { background-color: var(--banner-indigo); }
+.bg-banner-amber   { background-color: var(--banner-amber); }
+.bg-banner-rose    { background-color: var(--banner-rose); }
+.bg-banner-emerald { background-color: var(--banner-emerald); }
+.bg-banner-plum    { background-color: var(--banner-plum); }
+.bg-banner-slate   { background-color: var(--banner-slate); }
