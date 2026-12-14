@@ -6,3 +6,5 @@ target/
 *.war
 *.jar
 ACEglobalclassroom/
+src/main/resources/*
+!src/main/resources/messages.properties
